@@ -1,0 +1,5 @@
+- [home](home)
+- [Programming Languages](programmingLanguages)
+  - [Python](programmingLanguages-python)
+- [What I want to learn from IST](want2learn)
+- [My plans after High School](plansAfterHS)
