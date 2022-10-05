@@ -1,0 +1,22 @@
+# Here are some of the programming/formatting languages that we've discussed:
+
+- Compiled (performance) languages
+  - C/C++
+  - Java
+  - Fortan
+  - Cuda
+  - C#
+  - Dart
+- Interpreted (scripting) languages
+  - Lua
+  - [Python](programingLanguages-python]
+  - Julia
+  - bash
+  - zah
+  - R
+- Database languages
+  - SQL
+- Web design languages
+  - Markdown
+  - HTML
+  - JavaScript
