@@ -2,7 +2,7 @@ Welcome to the TEALS2 wiki!
 
 
 Here's the [Towers High School]
-(https:wwww.towershs.dekalb.k12.ga.us/) homepage!
+(https://www.towershs.dekalb.k12.ga.us/) homepage!
 
 
 ### Navigation
